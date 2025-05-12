@@ -3,7 +3,7 @@
     $hostname = "localhost";
     $username = "ecpi_user";
     $password = "Password1";
-    $dbname = "sdc310_midterm";
+    $dbname = "sdc310_final";
     $conn = mysqli_connect($hostname, $username, $password, $dbname);
 
     //Establish variables to support add/edit/delete
